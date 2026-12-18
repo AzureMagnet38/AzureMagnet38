@@ -1,16 +1,19 @@
-## Hi there 👋
+# Good morning, I'm AzureMagnet38 🎲
 
-<!--
-**AzureMagnet38/AzureMagnet38** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer · native Thai, fluent Hebrew
 
-Here are some ideas to get you started:
+**What do you work with?**
+`Swift` · `C#` · `Elixir` · `C & Linux` · `Go & Docker`.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly distributed systems, performance and APIs.
+
+**What do you do?**
+I'm a build engineer. There is no place like ~. Based in Prague Czechia.
+
+**Which languages do you speak?**
+Native Finnish, conversational Polish.
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
